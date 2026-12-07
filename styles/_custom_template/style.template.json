@@ -1,0 +1,31 @@
+{
+  "style_id": "{{STYLE_ID}}",
+  "name": "{{STYLE_NAME}}",
+  "reference": "{{REFERENCE_URL}}",
+  "resolution": [{{WIDTH}}, {{HEIGHT}}],
+  "fps": {{FPS}},
+  "render_family": "{{RENDER_FAMILY}}",
+  "code_only_support": "{{CODE_ONLY_SUPPORT}}",
+  "sample_strategy": "beats",
+  "compute_luma": false,
+  "palette": {
+    "bg_hex": "{{BG_HEX}}",
+    "accent_hex": "{{ACCENT_HEX}}"
+  },
+  "caption": {
+    "enabled": {{CAPTION_ENABLED}},
+    "font_family": {{CAPTION_FONT_JSON}},
+    "font_size_px": {{CAPTION_SIZE_PX}},
+    "color": "#FFFFFF",
+    "stroke_color": "#060501",
+    "position_y_pct": {{CAPTION_Y_PCT}},
+    "max_words": 3,
+    "uppercase": {{CAPTION_UPPERCASE}}
+  },
+  "audio": {
+    "requires_voice": {{REQUIRES_VOICE}},
+    "target_lufs": {{TARGET_LUFS}},
+    "bgm_mood": "{{BGM_MOOD}}",
+    "bpm": {{BPM}}
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "style_id": "01-palito-3d",
+  "name": "Boneco palito 2D em cenário 3D",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "render_family": "hybrid-openart-threejs",
+  "code_only_support": "full",
+  "sample_strategy": "beats",
+  "compute_luma": false,
+  "palette": {
+    "bg_hex": "#144bb4",
+    "accent_hex": "#d8364b"
+  },
+  "caption": {
+    "enabled": true,
+    "font_family": "\"Poppins\", \"Segoe UI\", Arial, sans-serif",
+    "font_size_px": 72,
+    "color": "#fcf9f5",
+    "stroke_color": "#060501",
+    "position_y_pct": 71.6,
+    "max_words": 3,
+    "uppercase": false
+  },
+  "audio": {
+    "requires_voice": true,
+    "target_lufs": -15.0,
+    "bgm_mood": "upbeat",
+    "bpm": 126.0
+  }
+}

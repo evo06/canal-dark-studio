@@ -1,0 +1,30 @@
+{
+  "style_id": "07-cinema-2d",
+  "name": "História 2D com cara de cinema",
+  "resolution": [1080, 1920],
+  "fps": 24,
+  "render_family": "hybrid-blockout-video-mcp",
+  "code_only_support": "partial-blockout",
+  "sample_strategy": "beats",
+  "compute_luma": false,
+  "palette": {
+    "bg_hex": "#1C2128",
+    "accent_hex": "#DFC312"
+  },
+  "caption": {
+    "enabled": true,
+    "font_family": "\"League Spartan\", \"Montserrat\", Arial, sans-serif",
+    "font_size_px": 68,
+    "color": "#DFC312",
+    "stroke_color": "#050505",
+    "position_y_pct": 81.0,
+    "max_words": 4,
+    "uppercase": false
+  },
+  "audio": {
+    "requires_voice": true,
+    "target_lufs": -15.0,
+    "bgm_mood": "dark",
+    "bpm": 84.0
+  }
+}

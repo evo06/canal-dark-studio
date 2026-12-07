@@ -1,0 +1,30 @@
+{
+  "style_id": "02-mapa-vox",
+  "name": "Documentário de mapa (Vox)",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "render_family": "threejs-code",
+  "code_only_support": "full",
+  "sample_strategy": "beats",
+  "compute_luma": false,
+  "palette": {
+    "bg_hex": "#EEE1C5",
+    "accent_hex": "#C4273A"
+  },
+  "caption": {
+    "enabled": false,
+    "font_family": "\"Inter\", \"Segoe UI\", Arial, sans-serif",
+    "font_size_px": 44,
+    "color": "#FFFFFF",
+    "stroke_color": "#111111",
+    "position_y_pct": 86.0,
+    "max_words": 6,
+    "uppercase": false
+  },
+  "audio": {
+    "requires_voice": true,
+    "target_lufs": -16.7,
+    "bgm_mood": "upbeat",
+    "bpm": 100.0
+  }
+}

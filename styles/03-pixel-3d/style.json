@@ -1,0 +1,31 @@
+{
+  "style_id": "03-pixel-3d",
+  "name": "Explicativo 3D em pixel",
+  "resolution": [1080, 1920],
+  "render_resolution": [360, 640],
+  "fps": 30,
+  "render_family": "threejs-code",
+  "code_only_support": "full",
+  "sample_strategy": "beats",
+  "compute_luma": false,
+  "palette": {
+    "bg_hex": "#242842",
+    "accent_hex": "#B7525E"
+  },
+  "caption": {
+    "enabled": false,
+    "font_family": "\"Press Start 2P\", \"Consolas\", monospace",
+    "font_size_px": 50,
+    "color": "#F2F5F1",
+    "stroke_color": "#212740",
+    "position_y_pct": 22.0,
+    "max_words": 5,
+    "uppercase": true
+  },
+  "audio": {
+    "requires_voice": false,
+    "target_lufs": -14.0,
+    "bgm_mood": "upbeat",
+    "bpm": 150.0
+  }
+}

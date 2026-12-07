@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{VIDEO_TITLE}}</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: {{WIDTH}}px; height: {{HEIGHT}}px; overflow: hidden; background: {{BG_HEX}};
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+    #stage { position: relative; width: {{WIDTH}}px; height: {{HEIGHT}}px; overflow: hidden; }
+    #gl-canvas { position: absolute; inset: 0; width: {{WIDTH}}px; height: {{HEIGHT}}px; display: block; }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/vendor/three.js/build/three.module.js",
+      "three/addons/": "/vendor/three.js/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="gl-canvas"></canvas>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

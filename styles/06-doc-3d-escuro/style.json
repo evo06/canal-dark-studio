@@ -1,0 +1,30 @@
+{
+  "style_id": "06-doc-3d-escuro",
+  "name": "Documentário 3D escuro (fern)",
+  "resolution": [1080, 1920],
+  "fps": 25,
+  "render_family": "threejs-code",
+  "code_only_support": "full",
+  "sample_strategy": "shots",
+  "compute_luma": true,
+  "palette": {
+    "bg_hex": "#0B0E14",
+    "accent_hex": "#FFA24A"
+  },
+  "caption": {
+    "enabled": false,
+    "font_family": "\"Segoe UI\", Arial, sans-serif",
+    "font_size_px": 56,
+    "color": "#EEF2F7",
+    "stroke_color": "#06080D",
+    "position_y_pct": 76.0,
+    "max_words": 4,
+    "uppercase": false
+  },
+  "audio": {
+    "requires_voice": true,
+    "target_lufs": -15.0,
+    "bgm_mood": "dark",
+    "bpm": 80.0
+  }
+}

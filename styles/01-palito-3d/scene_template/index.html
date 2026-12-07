@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{VIDEO_TITLE}}</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: {{WIDTH}}px; height: {{HEIGHT}}px; overflow: hidden; background: {{BG_HEX}};
+      font-family: "Poppins", "Arial Rounded MT Bold", "Segoe UI", Arial, sans-serif;
+    }
+    #stage { position: relative; width: {{WIDTH}}px; height: {{HEIGHT}}px; overflow: hidden; }
+    #gl-canvas { position: absolute; inset: 0; width: {{WIDTH}}px; height: {{HEIGHT}}px; display: block; }
+    #watermark {
+      position: absolute; top: 52px; right: 48px; padding: 6px 14px; border-radius: 999px;
+      background: rgba(6, 5, 1, 0.44); border: 1.5px solid rgba(252, 249, 245, 0.48);
+      font-size: 20px; font-weight: 700; color: rgba(252, 249, 245, 0.90);
+      letter-spacing: 0.3px; pointer-events: none;
+    }
+    #caption-wrap {
+      position: absolute; left: 48px; right: 48px; top: {{CAPTION_TOP_PX}}px;
+      transform: translateY(-100%); text-align: center; pointer-events: none;
+    }
+    #caption-text {
+      display: inline-block; font-family: {{CAPTION_FONT}};
+      font-weight: 800; font-size: {{CAPTION_SIZE_PX}}px; line-height: 1.08; color: {{CAPTION_COLOR}};
+      -webkit-text-stroke: 13px {{CAPTION_STROKE}}; paint-order: stroke fill;
+      filter: drop-shadow(0 6px 8px rgba(6, 5, 1, 0.68)); white-space: nowrap;
+    }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/vendor/three.js/build/three.module.js",
+      "three/addons/": "/vendor/three.js/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="gl-canvas"></canvas>
+    <div id="watermark">{{CHANNEL_HANDLE}}</div>
+    <div id="caption-wrap"><div id="caption-text"></div></div>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

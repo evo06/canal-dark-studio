@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "styles": [
+    {
+      "id": "01-palito-3d",
+      "name": "Boneco palito 2D em cenário 3D",
+      "reference": "Ricks Clips",
+      "resolution": [1080, 1920],
+      "fps": 30,
+      "render_family": "hybrid-openart-threejs",
+      "requires_voice": true,
+      "code_only_support": "full",
+      "engine_status": "ready",
+      "summary": "Bonecos palito 2D em cenário 3D colorido com paralaxe, objeto herói 3D, 4 transições e legenda 1-3 palavras a 71,6%."
+    },
+    {
+      "id": "02-mapa-vox",
+      "name": "Documentário de mapa (Vox)",
+      "reference": "Vox (Amazônia / Hong Kong)",
+      "resolution": [1920, 1080],
+      "fps": 30,
+      "render_family": "threejs-code",
+      "requires_voice": true,
+      "code_only_support": "full",
+      "engine_status": "guide-ready",
+      "summary": "Mapa em papel de arquivo (#EEE1C5) 100% em código com planos em alturas diferentes, câmera contínua sem cortes e tarjas amarelas."
+    },
+    {
+      "id": "03-pixel-3d",
+      "name": "Explicativo 3D em pixel",
+      "reference": "@engineeredwithin1",
+      "resolution": [1080, 1920],
+      "fps": 30,
+      "render_family": "threejs-code",
+      "requires_voice": false,
+      "code_only_support": "full",
+      "engine_status": "guide-ready",
+      "summary": "Explicador 'como funciona' em 360x640 ampliado 3x com dithering Bayer 4x4, raio-X em 3 passes e sincronização a 150 BPM sem voz."
+    },
+    {
+      "id": "04-blocos",
+      "name": "História de blocos ('Nessa cidade...')",
+      "reference": "Reels história de blocos",
+      "resolution": [1080, 1920],
+      "fps": 30,
+      "render_family": "threejs-code",
+      "requires_voice": true,
+      "code_only_support": "full",
+      "engine_status": "guide-ready",
+      "summary": "Cidades e bonecos de bloco 100% Three.js com cortes secos rápidos e legenda em pílula preta a 70% com destaque amarelo."
+    },
+    {
+      "id": "05-3d-realista",
+      "name": "Short 3D realista PBR",
+      "reference": "Canais 'o que acontece se' em 3D",
+      "resolution": [1080, 1920],
+      "fps": 30,
+      "render_family": "threejs-code",
+      "requires_voice": true,
+      "code_only_support": "full",
+      "engine_status": "guide-ready",
+      "summary": "Materiais PBR, HDRI CC0 (Poly Haven / Quaternius), chicote borrado entre estações e legenda branca simples a 78%."
+    },
+    {
+      "id": "06-doc-3d-escuro",
+      "name": "Documentário 3D escuro (fern)",
+      "reference": "fern",
+      "resolution": [1080, 1920],
+      "fps": 25,
+      "render_family": "threejs-code",
+      "requires_voice": true,
+      "code_only_support": "full",
+      "engine_status": "ready",
+      "summary": "Cenários noturnos com até 2 luzes coloridas, manequins com IK de 2 ossos, etiquetas 3D projetadas e pós-processamento ACES."
+    },
+    {
+      "id": "07-cinema-2d",
+      "name": "História 2D com cara de cinema",
+      "reference": "Zelva",
+      "resolution": [1080, 1920],
+      "fps": 24,
+      "render_family": "hybrid-blockout-video-mcp",
+      "requires_voice": true,
+      "code_only_support": "partial-blockout",
+      "engine_status": "guide-ready",
+      "summary": "Narrativa dramática em 3 camadas com legenda amarela (#DFC312) a 81%; código faz block-out 2D e gerador externo finaliza arte/atuação."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "channel": {
+    "name": "{{CHANNEL_NAME}}",
+    "handle": "{{CHANNEL_HANDLE}}",
+    "slug": "{{CHANNEL_SLUG}}",
+    "language": "{{LANGUAGE}}",
+    "niche": "{{NICHE}}",
+    "platforms": {{PLATFORMS_JSON}}
+  },
+  "style_id": "{{STYLE_ID}}",
+  "voice": {
+    "provider": "{{AUDIO_TOOL}}",
+    "name": "{{VOICE_NAME}}",
+    "rate": "{{VOICE_RATE}}",
+    "pitch": "{{VOICE_PITCH}}"
+  },
+  "palette": {
+    "bg_hex": "{{BG_HEX}}",
+    "accent_hex": "{{ACCENT_HEX}}"
+  },
+  "tools": {
+    "mode": "{{TOOLS_MODE}}",
+    "image": "{{IMAGE_TOOL}}",
+    "video": "{{VIDEO_TOOL}}",
+    "audio": "{{AUDIO_TOOL}}",
+    "mcp_servers": {{MCP_SERVERS_JSON}},
+    "openart_project": "{{OPENART_PROJECT}}"
+  }
+}

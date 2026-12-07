@@ -1,0 +1,32 @@
+{
+  "style_id": "04-blocos",
+  "name": "História de blocos",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "render_family": "threejs-code",
+  "code_only_support": "full",
+  "sample_strategy": "beats",
+  "compute_luma": false,
+  "palette": {
+    "bg_hex": "#3B7397",
+    "accent_hex": "#F0F229"
+  },
+  "caption": {
+    "enabled": true,
+    "font_family": "\"Poppins\", \"Segoe UI\", Arial, sans-serif",
+    "font_size_px": 64,
+    "color": "#FFFFFF",
+    "stroke_color": "#060501",
+    "pill_bg": "#060501",
+    "highlight_color": "#F0F229",
+    "position_y_pct": 70.0,
+    "max_words": 3,
+    "uppercase": false
+  },
+  "audio": {
+    "requires_voice": true,
+    "target_lufs": -14.0,
+    "bgm_mood": "upbeat",
+    "bpm": 124.0
+  }
+}

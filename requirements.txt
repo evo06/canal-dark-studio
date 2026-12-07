@@ -1,0 +1,12 @@
+# Dependências principais do estúdio (100% código local + render determinístico)
+edge-tts>=7.0.0
+playwright>=1.50.0
+pillow>=10.0.0
+numpy>=1.26.0
+opencv-python-headless>=4.10.0
+yt-dlp>=2025.1.1
+
+# Opcional — engenharia reversa avançada de vídeos de referência (Opção 8 do onboarding)
+# Descomente se quiser usar transcrição/OCR automático via rea-video:
+# rea-video[ocr,asr]
+# faster-whisper
